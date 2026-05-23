@@ -1,0 +1,253 @@
+MEDICAID PROGRAM OVERVIEW AND ELIGIBILITY GUIDE
+U.S. Department of Health and Human Services
+Centers for Medicare & Medicaid Services (CMS)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: WHAT IS MEDICAID?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Medicaid is a joint federal and state program that provides health coverage to millions of Americans, including eligible low-income adults, children, pregnant women, elderly adults, and people with disabilities. Medicaid is administered by states, according to federal requirements. The program is funded jointly by states and the federal government.
+
+Medicaid is the single largest source of health coverage in the United States. As of 2024, over 90 million people are enrolled in Medicaid and the Children's Health Insurance Program (CHIP).
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: ELIGIBILITY REQUIREMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 General Eligibility Categories
+
+To be eligible for Medicaid, individuals must meet income and other requirements. The main eligibility groups are:
+
+1. LOW-INCOME ADULTS (Medicaid Expansion)
+   - Under the Affordable Care Act (ACA), states can expand Medicaid to cover adults under age 65 with incomes up to 138% of the Federal Poverty Level (FPL).
+   - As of 2024, 40 states and the District of Columbia have adopted Medicaid expansion.
+   - In expansion states, a single adult earning up to approximately $20,783 per year qualifies.
+
+2. CHILDREN
+   - Children in families with incomes up to at least 133% FPL qualify for Medicaid.
+   - Many states cover children with higher income limits through CHIP (up to 200-300% FPL in many states).
+
+3. PREGNANT WOMEN
+   - Pregnant women are eligible at income levels at or above 133% FPL in most states.
+   - Many states provide higher income thresholds for pregnant women (up to 200% FPL or more).
+   - Coverage continues for 12 months postpartum in all states as of 2023.
+
+4. ELDERLY AND PEOPLE WITH DISABILITIES
+   - Aged (65+), blind, or disabled individuals may qualify for Medicaid, often through SSI eligibility.
+   - These individuals must meet income and asset limits, which vary by state.
+
+5. PARENTS AND CARETAKER RELATIVES
+   - Parents and caretaker relatives of dependent children may qualify, but income limits vary widely by state.
+
+2.2 Federal Poverty Level (FPL) Guidelines for 2024
+
+Household Size | 100% FPL   | 138% FPL   | 200% FPL
+─────────────────────────────────────────────────────
+1 person       | $15,060     | $20,783     | $30,120
+2 people       | $20,440     | $28,207     | $40,880
+3 people       | $25,820     | $35,631     | $51,640
+4 people       | $31,200     | $43,056     | $62,400
+5 people       | $36,580     | $50,480     | $73,160
+
+Note: Alaska and Hawaii have higher FPL thresholds.
+
+2.3 Non-Financial Eligibility Requirements
+
+In addition to income, applicants must meet:
+- Residency: Must be a resident of the state in which they are applying.
+- Citizenship/Immigration Status: Must be a U.S. citizen or qualified non-citizen (lawfully present immigrants generally must wait 5 years before becoming eligible, with exceptions for pregnant women and children in some states).
+- Age: Varies by eligibility category.
+- Social Security Number: Applicants must provide or apply for a Social Security Number.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: COVERED BENEFITS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 Mandatory Benefits (All States Must Cover)
+
+Federal law requires all state Medicaid programs to cover the following services:
+- Inpatient and outpatient hospital services
+- Physician services
+- Laboratory and X-ray services
+- Home health services
+- Nursing facility services for adults 21+
+- Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) for children under 21
+- Family planning services and supplies
+- Federally Qualified Health Center (FQHC) services
+- Rural health clinic services
+- Nurse midwife services
+- Certified pediatric and family nurse practitioner services
+- Transportation to medical appointments (non-emergency medical transportation)
+
+3.2 Optional Benefits (State Discretion)
+
+States may also choose to cover:
+- Prescription drugs (virtually all states cover this)
+- Dental services for adults
+- Vision care and eyeglasses
+- Physical therapy, occupational therapy, speech therapy
+- Hospice care
+- Case management services
+- Clinic services
+- Prosthetics and orthotics
+- Private duty nursing
+
+3.3 Dental Coverage
+
+Medicaid dental coverage for ADULTS varies significantly by state:
+- Comprehensive dental: ~17 states
+- Limited dental (emergency only): ~15 states
+- No dental coverage for adults: remaining states
+
+For CHILDREN under 21, dental care is a mandatory benefit under EPSDT. This includes preventive care (cleanings, X-rays, sealants), restorative care (fillings, crowns), orthodontia when medically necessary, and emergency dental care.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: HOW TO APPLY FOR MEDICAID
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 Application Methods
+
+You can apply for Medicaid through:
+
+1. ONLINE: Through your state's Medicaid website or Healthcare.gov (HealthCare.gov applications are forwarded to the state Medicaid agency)
+2. BY PHONE: Call your state Medicaid office
+3. IN PERSON: Visit your local Department of Social Services or Medicaid office
+4. BY MAIL: Request a paper application from the state Medicaid office
+
+4.2 Required Documents
+
+When applying, you typically need:
+- Proof of identity (driver's license, state ID, passport, birth certificate)
+- Proof of residency (utility bill, lease agreement, bank statement)
+- Proof of citizenship or immigration status
+- Proof of income (pay stubs, tax returns, employer letter, Social Security award letter)
+- Social Security numbers for all household members
+- Information about other health insurance coverage
+
+4.3 Application Processing
+
+- States must process Medicaid applications within 45 days for most applicants
+- Disability-related applications must be processed within 90 days
+- If approved, coverage can be backdated up to 3 months prior to the application date for eligible expenses
+
+4.4 Retroactive Coverage
+
+Medicaid can cover medical bills from up to 3 months before the month of application, as long as the applicant would have been eligible during that time. This is called "retroactive eligibility" and can be crucial for people with large medical bills.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: MEDICAID vs. MEDICARE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Many people confuse Medicaid and Medicare. Here are the key differences:
+
+Feature         | Medicaid                        | Medicare
+────────────────────────────────────────────────────────────────
+Administered by | State + Federal jointly          | Federal government
+Eligibility     | Based on income/need            | Based on age (65+) or disability
+Primary users   | Low-income individuals           | Seniors and disabled individuals
+Cost            | Typically free or very low cost  | Premiums, deductibles, copays
+Dental          | Varies by state                 | Limited (Medicare Advantage may cover)
+Long-term care  | Covers nursing home care        | Limited coverage (100 days max)
+Funded by       | Federal + state taxes           | Payroll taxes + premiums
+
+DUAL ELIGIBILITY: Some people qualify for both Medicaid AND Medicare. They are called "dual eligibles" or "Medicare Savings Program" beneficiaries. Medicaid can help pay Medicare premiums, deductibles, and copayments for these individuals.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: MEDICAID MANAGED CARE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Most Medicaid beneficiaries today receive their care through Managed Care Organizations (MCOs). Over 70% of Medicaid enrollees are in some form of managed care.
+
+6.1 Types of Managed Care
+
+- Comprehensive Managed Care Organizations (MCOs): Capitated plans responsible for all covered services
+- Primary Care Case Management (PCCM): Fee-for-service with a primary care provider who manages care
+- Limited Benefit Plans: Managed care covering specific services (behavioral health, dental)
+
+6.2 Beneficiary Rights in Managed Care
+
+Medicaid managed care enrollees have the right to:
+- Choose a primary care provider within the plan's network
+- Receive a copy of the plan's covered services
+- Access emergency care 24/7 regardless of network
+- Request a second opinion
+- File grievances and appeals
+- Request a fair hearing from the state if benefits are denied
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7: WAIVER PROGRAMS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Medicaid waiver programs allow states to test new approaches to delivering and paying for Medicaid services.
+
+7.1 Section 1115 Waivers
+
+Section 1115 of the Social Security Act gives the Secretary of Health and Human Services authority to approve experimental, pilot, or demonstration projects that are likely to promote the objectives of the Medicaid program. Examples include:
+- Work requirements (blocked by courts in many cases)
+- Premiums and cost-sharing for certain groups
+- Expanded eligibility above standard limits
+- Innovative delivery system reforms
+
+7.2 Home and Community-Based Services (HCBS) Waivers — Section 1915(c)
+
+These waivers allow states to provide long-term services and supports in home and community settings rather than nursing facilities. Services may include:
+- Personal care assistance
+- Adult day services
+- Respite care for caregivers
+- Supported employment
+- Home modifications
+- Assistive technology
+- Specialized medical equipment
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8: MEDICAID AND LONG-TERM CARE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Medicaid is the primary payer for long-term care services in the United States, covering more than 60% of all nursing home residents.
+
+8.1 Nursing Facility Coverage
+
+To qualify for Medicaid-covered nursing home care, individuals must:
+- Meet the clinical level-of-care criteria (requiring a nursing facility level of care)
+- Meet financial eligibility requirements (income and asset limits)
+
+Asset limits for nursing home coverage are typically:
+- Individual: $2,000 in countable assets (varies by state)
+- Married couple (one in nursing home): community spouse may keep between $30,324 and $154,140 in assets (2024 figures), known as the Community Spouse Resource Allowance (CSRA)
+
+8.2 Medicaid Estate Recovery
+
+Federal law requires states to seek recovery of Medicaid costs from the estates of deceased Medicaid beneficiaries who were age 55 or older when they received Medicaid-covered long-term care services. States may place liens on property or seek recovery from estates.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 9: CHILDREN'S HEALTH INSURANCE PROGRAM (CHIP)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHIP provides health coverage to children in families with incomes too high to qualify for Medicaid but who cannot afford private insurance.
+
+Key facts:
+- CHIP is funded jointly by states and the federal government
+- States can design CHIP as a separate program or as a Medicaid expansion
+- Income limits range from 200% to 400% FPL depending on the state
+- Premiums are low (capped at 5% of family income)
+- Benefits are comprehensive: doctor visits, immunizations, dental, vision, prescriptions, emergency care, and mental health services
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 10: REDETERMINATION AND CONTINUOUS ENROLLMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Medicaid enrollees must renew their coverage periodically — typically annually — through a process called redetermination.
+
+States must:
+- Send renewal notices at least 60 days before coverage renewal date
+- Allow enrollees to renew online, by phone, by mail, or in person
+- Use available data sources (IRS, SSA) to auto-renew when possible
+- Give enrollees 30 days to respond to renewal requests
+
+Following the COVID-19 pandemic continuous enrollment provisions, states began the "unwinding" process in April 2023, disenrolling individuals who no longer qualify. CMS required states to follow specific guardrails to minimize inappropriate disenrollments.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+END OF DOCUMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Source: Centers for Medicare & Medicaid Services (CMS)
+Last Updated: January 2024

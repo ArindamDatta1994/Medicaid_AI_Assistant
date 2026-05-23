@@ -1,0 +1,187 @@
+MEDICAID BEHAVIORAL HEALTH, PRESCRIPTION DRUGS, AND SPECIAL PROGRAMS
+Centers for Medicare & Medicaid Services — Reference Guide 2024
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION A: BEHAVIORAL HEALTH SERVICES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+A.1 Mental Health Coverage
+
+Medicaid is the nation's largest payer for mental health services. Federal parity law (the Mental Health Parity and Addiction Equity Act) requires that mental health and substance use disorder benefits be no more restrictive than medical/surgical benefits.
+
+Covered mental health services typically include:
+- Inpatient psychiatric hospitalization
+- Outpatient therapy (individual, group, family)
+- Crisis intervention services
+- Assertive Community Treatment (ACT)
+- Psychiatric rehabilitation
+- Medication management
+- Case management for individuals with serious mental illness
+- Peer support services
+
+A.2 Substance Use Disorder (SUD) Treatment
+
+Medicaid covers a full continuum of SUD services:
+- Medically managed intensive inpatient treatment
+- Residential treatment services
+- Intensive outpatient programs (IOP)
+- Outpatient counseling
+- Medication-Assisted Treatment (MAT): methadone, buprenorphine (Suboxone), naltrexone
+- Peer recovery support services
+- Opioid Treatment Programs (OTPs)
+
+A.3 IMD Exclusion
+
+An important limitation: Federal law prohibits Medicaid reimbursement for services in "Institutions for Mental Diseases" (IMDs) — facilities with more than 16 beds that primarily serve people with mental illness or substance use disorders — for adults aged 21-64. Many states have obtained waivers to work around this restriction for SUD treatment.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION B: PRESCRIPTION DRUG COVERAGE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+B.1 Medicaid Prescription Drug Coverage
+
+While prescription drugs are an optional benefit, all 50 states cover outpatient prescription drugs. States must cover all drugs from manufacturers who sign a rebate agreement with CMS (virtually all major manufacturers participate).
+
+States may use:
+- Preferred Drug Lists (PDLs): List of preferred, cost-effective drugs
+- Prior Authorization (PA): Require approval before covering certain drugs
+- Step Therapy: Require trying less expensive drugs before more costly ones
+- Quantity Limits: Limit quantities dispensed
+
+B.2 Medicaid Drug Rebate Program (MDRP)
+
+Manufacturers must pay rebates to Medicaid programs. The basic rebate is:
+- Brand-name drugs: 23.1% of the Average Manufacturer Price (AMP)
+- Generic drugs: 13% of AMP
+- Additional inflation rebate if price increases exceed inflation
+
+These rebates significantly reduce net drug costs for state programs.
+
+B.3 Insulin and Key Medications
+
+Following federal guidance, most states must ensure that insulin and other critical medications are accessible without barriers for Medicaid beneficiaries. Out-of-pocket costs for Medicaid beneficiaries are very low — nominal copays of $1-$4 for most medications.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION C: MATERNAL AND CHILD HEALTH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+C.1 Pregnancy Coverage
+
+Medicaid covers pregnancy-related services including:
+- Prenatal care (all trimesters)
+- Labor and delivery (hospital and birth center)
+- Postpartum care for 12 months after delivery (extended by ARP 2021)
+- Mental health screening and treatment during and after pregnancy
+- Substance use disorder screening and treatment
+- Nutrition counseling
+
+Medicaid finances approximately 42% of all U.S. births.
+
+C.2 EPSDT (Early and Periodic Screening, Diagnostic, and Treatment)
+
+EPSDT is one of the strongest benefit packages available to Medicaid-enrolled children under 21. It requires states to provide:
+
+Screening services:
+- Comprehensive health and developmental history
+- Unclothed physical exam
+- Vision, hearing, and dental screening
+- Immunizations per CDC schedule
+- Lead screening
+- Developmental and autism screening (per AAP schedule)
+- Age-appropriate screenings for STIs, depression, substance use
+
+Treatment services:
+- Any service that is medically necessary, even if not otherwise covered by the state plan
+- Dental treatment including orthodontia when medically necessary
+- Mental health and SUD services
+- Specialty care coordination
+
+C.3 Birth Control and Family Planning
+
+Medicaid covers a comprehensive range of family planning services at no cost to beneficiaries:
+- Contraception counseling and prescriptions
+- Long-acting reversible contraception (LARCs): IUDs, implants
+- Sterilization
+- Pregnancy testing
+- STI screening and treatment
+
+Family planning services are available even to individuals who don't otherwise qualify for full Medicaid in many states.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION D: MEDICAID FOR PEOPLE WITH DISABILITIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+D.1 Eligibility Pathways
+
+People with disabilities can access Medicaid through:
+1. SSI (Supplemental Security Income) pathway — automatic in most states
+2. Medically Needy pathway — for those with high medical expenses
+3. Special income rules for working individuals with disabilities (Medicaid Buy-In)
+4. Katie Beckett / TEFRA waivers for children with complex medical needs (income based on child's income, not parent's)
+
+D.2 Medicaid Buy-In for Workers with Disabilities
+
+Many states offer a "Medicaid Buy-In" program allowing people with disabilities to work and earn income without losing Medicaid coverage. Income and premium thresholds vary by state. This removes a major barrier to employment for people with disabilities.
+
+D.3 Long-Term Services and Supports (LTSS)
+
+Medicaid LTSS includes:
+- Nursing facility care
+- Home and community-based services (HCBS)
+- Personal care attendant services
+- Supported living arrangements
+- Day habilitation programs
+- Supported employment services
+- Assistive technology
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION E: GRIEVANCES, APPEALS, AND FAIR HEARINGS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+E.1 When Medicaid Can Deny or Reduce Benefits
+
+Medicaid must provide written notice before:
+- Denying an application
+- Terminating or reducing benefits
+- Denying a service request
+
+The notice must explain the reason, cite the legal basis, and explain appeal rights.
+
+E.2 Appeal Process
+
+Beneficiaries have the right to:
+
+Step 1 — INTERNAL APPEAL (Managed Care Plans): 
+File a grievance or appeal with the MCO within 60 days of the adverse action. MCO must respond within 30 days for standard, 72 hours for expedited appeals.
+
+Step 2 — STATE FAIR HEARING:
+If unsatisfied with the MCO decision, request a State Fair Hearing from the state Medicaid agency within 90 days of the notice. An independent hearing officer reviews the case.
+
+Step 3 — EXTERNAL INDEPENDENT REVIEW:
+Some states offer or require independent external review before or after the fair hearing.
+
+Step 4 — FEDERAL COURT:
+If state remedies are exhausted, individuals may file suit in federal court.
+
+E.3 Aid Pending Appeals
+
+If a beneficiary appeals a reduction or termination of benefits, and files the appeal timely, benefits must continue at the current level during the appeal (called "aid pending"). If the beneficiary loses the appeal, the state may recover the cost of services provided during the appeal period.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION F: SOCIAL DETERMINANTS OF HEALTH (SDOH)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CMS has increasingly encouraged states to address Social Determinants of Health (SDOH) through Medicaid. Examples include:
+
+- Housing supports (transitional housing, tenancy supports)
+- Food insecurity interventions (medically tailored meals, nutrition education)
+- Transportation to non-medical appointments
+- Workforce training and employment supports
+- Community health worker services
+- Violence prevention programs
+
+Several states have received Section 1115 waiver authority to fund SDOH-related services as Medicaid benefits, representing a significant expansion of what Medicaid covers beyond traditional medical care.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+END OF DOCUMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

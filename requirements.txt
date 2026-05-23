@@ -1,0 +1,30 @@
+# Core LangChain ecosystem
+langchain==0.3.7
+langchain-core==0.3.15
+langchain-community==0.3.7
+langchain-groq==0.2.1
+langchain-huggingface==0.1.2
+langgraph==0.2.45
+
+# Vector Store
+chromadb==0.5.18
+
+# Embeddings (local, no API key needed)
+sentence-transformers==3.3.1
+
+# Document Loading
+pypdf==5.1.0
+unstructured==0.16.5
+
+# Environment & Config
+python-dotenv==1.0.1
+pydantic==2.10.2
+pydantic-settings==2.6.1
+
+# CLI & Display
+rich==13.9.4
+typer==0.13.1
+
+# Utilities
+numpy==1.26.4
+tiktoken==0.8.0
